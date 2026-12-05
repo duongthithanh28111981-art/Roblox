@@ -53,8 +53,11 @@ class ScreenCaptureService : Service() {
         val notification: Notification = NotificationCompat.Builder(this, channelId)
             .setContentTitle("Aimbot Running")
             .setContentText("Đang phân tích màn hình...")
-            .setSmallIcon(android.R.drawable.ic_menu_camera)
+            .setSmallIcon(android.R.drawable.ic_menu_camera) // Icon hiện ở góc trên
+            .setPriority(NotificationCompat.PRIORITY_LOW)
             .build()
+            
+        // Hiện thông báo trên thanh trạng thái
         startForeground(1, notification)
     }
 
