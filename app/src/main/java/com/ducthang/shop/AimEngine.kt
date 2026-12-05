@@ -4,7 +4,8 @@ import android.graphics.Bitmap
 import kotlin.math.sqrt
 
 object AimEngine {
-    const val TARGET_PACKAGE = "com.garena.ffvn"
+    // Đã đổi thành var để có thể thay đổi khi chọn Game khác
+    var TARGET_PACKAGE = "com.garena.ffvn"
     
     var enabled = false
     var smooth = 1.0f 
