@@ -8,8 +8,8 @@ object AimEngine {
     var TARGET_PACKAGE = "com.garena.ffvn"
     
     var enabled = false
-    var smooth = 1.0f 
-    var fovRadius = 1000f 
+    var smooth = 2.0f 
+    var fovRadius = 3000f 
     
     fun processFrame(bmp: Bitmap): Boolean {
         if (!enabled || AimService.instance == null) return false
@@ -51,7 +51,7 @@ object AimEngine {
             val dy = (targetY - cy) * smooth
             
             if (dx * dx + dy * dy > 5) {
-                AimService.instance?.swipe(cx, cy, cx + dx, cy + dy, 5)
+                AimService.instance?.swipe(cx, cy, cx + dx, cy + dy, 1)
             }
             return true
         }
